@@ -170,35 +170,6 @@ if (people) {
 
 ---
 
-## 🐛 Possíveis erros
-
-### ❌ ERR_CONNECTION_REFUSED
-
-* Backend não está rodando
-* Porta errada
-* URL errada
-
-✔️ Solução:
-
-* Rodar JSON Server
-* Conferir API_URL
-
----
-
-### ❌ 404 Not Found
-
-* ID inválido
-* Endpoint errado
-
----
-
-### ❌ Failed to fetch
-
-* API fora do ar
-* Problema de rede
-
----
-
 ## 📌 Exemplo de db.json
 
 ```
@@ -219,15 +190,9 @@ if (people) {
 
 ## 📚 Conclusão
 
-Este projeto é ideal para aprender:
-
 * Consumo de API
 * CRUD
 * React Native
 * Integração frontend + backend
 
 ---
-
-## 👨‍💻 Autor
-
-Projeto desenvolvido para fins educacionais.
